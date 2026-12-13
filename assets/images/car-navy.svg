@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 180" role="img" aria-label="Araç görseli">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef2fa"/><stop offset="1" stop-color="#dde5f3"/></linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f3a6d" stop-opacity=".92"/><stop offset="1" stop-color="#1f3a6d"/></linearGradient>
+  </defs>
+  <rect width="300" height="180" fill="url(#bg)"/>
+  <ellipse cx="152" cy="146" rx="112" ry="9" fill="#000" opacity=".14"/>
+  <path d="M28 124V108q0-12 16-16l36-8 24-26q6-6 15-6h77q12 0 20 9l22 23 28 7q13 4 13 17v16z" fill="url(#body)" stroke="#000" stroke-opacity=".18" stroke-width="1.5"/>
+  <path d="M112 62l-14 22h52V62zM158 62v22h66l-20-22z" fill="#cfe0f5" opacity=".9" stroke="#000" stroke-opacity=".18" stroke-width="1.2"/>
+  <rect x="262" y="104" width="12" height="7" rx="3" fill="#ffe7a3"/>
+  <rect x="28" y="104" width="9" height="7" rx="3" fill="#ff7b72"/>
+  <path d="M154 86v36" stroke="#000" stroke-opacity=".15" stroke-width="1.5"/>
+  <g><circle cx="82" cy="124" r="21" fill="#1b2230"/><circle cx="82" cy="124" r="11" fill="#c9d1de"/><circle cx="82" cy="124" r="4" fill="#6b7587"/></g>
+  <g><circle cx="224" cy="124" r="21" fill="#1b2230"/><circle cx="224" cy="124" r="11" fill="#c9d1de"/><circle cx="224" cy="124" r="4" fill="#6b7587"/></g>
+</svg>

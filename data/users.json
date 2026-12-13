@@ -1,0 +1,9 @@
+[
+    {
+        "id": 1,
+        "username": "Seyhan",
+        "password_hash": "$2y$10$b3FaRnMg1vREZE9pUH2bO.tpkxz9pd5A7jPg.DuIhL13D4Tdds0.e",
+        "full_name": "Seyhan Tüzer",
+        "role": "Yönetici"
+    }
+]

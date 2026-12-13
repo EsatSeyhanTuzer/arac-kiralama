@@ -1,0 +1,8 @@
+# Bu klasöre tarayıcıdan doğrudan erişimi engelle (Apache 2.4 ve 2.2 uyumlu)
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+</IfModule>

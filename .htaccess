@@ -1,0 +1,3 @@
+Options -Indexes
+
+# Tüm dizin listelemeleri kapalı. Hassas klasörler kendi .htaccess dosyalarıyla korunur.

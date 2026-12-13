@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 180" role="img" aria-label="Görsel yok">
+  <rect width="300" height="180" fill="#e9edf4"/>
+  <g fill="none" stroke="#9aa6bb" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" transform="translate(110 55)">
+    <path d="M10 62h60M4 44l8-24a8 8 0 0 1 7.6-5.6h40.8A8 8 0 0 1 68 20l8 24v16a4 4 0 0 1-4 4h-6a4 4 0 0 1-4-4v-4H18v4a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/>
+    <path d="M12 38h56"/>
+  </g>
+  <text x="150" y="150" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#8793aa">Görsel yok</text>
+</svg>

@@ -1,0 +1,10 @@
+# İşletim sistemi / editör dosyaları
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Çalışma sırasında oluşan geçici dosyalar
+data/.lock
+data/*.tmp
+*.log
